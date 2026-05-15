@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+packages/
+*.user
+*.suo
+*.pubxml.user
+[Dd]ebug/
+[Rr]elease/
+_ReSharper*/
+*.ncrunch*
